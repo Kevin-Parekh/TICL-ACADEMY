@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+![Cognitive Edge](.github/card.svg)
 
-# Run and deploy your AI Studio app
+# Cognitive Edge
 
-This contains everything you need to run your app locally.
+Landing page concept for an AI academy.
 
-View your app in AI Studio: https://ai.studio/apps/232491f9-1225-4f44-8523-fd5755c8895f
+[All projects](https://github.com/Kevin-Parekh/) | [LinkedIn](https://www.linkedin.com/in/kevin-parekh-a425013b2/)
 
-## Run Locally
+## Overview
 
-**Prerequisites:**  Node.js
+A design concept for an AI education brand. Programs and figures shown in it are placeholder content.
 
+## Key Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Hero, featured courses and process sections
+2. Curriculum overview
+3. Animated, responsive layout
+
+## Tech Stack
+
+`React` `TypeScript` `Tailwind CSS` `Motion`
+
+## Skills Learnt
+
+| Area | What this project covers |
+| :-- | :-- |
+| Frontend | Component based landing page in React |
+| Animation | Scroll and entry motion |
+| Design | Course marketing page structure |
+
+## Getting Started
+
+```bash
+git clone https://github.com/Kevin-Parekh/TICL-ACADEMY.git
+cd TICL-ACADEMY
+npm install
+npm run dev
+```
+
+Requires Node.js 18 or newer.
+
+## Author
+
+**Kevin Parekh**, I.T engineer and AI trainer, Bhavnagar, Gujarat, India
+
+[GitHub](https://github.com/Kevin-Parekh) | [LinkedIn](https://www.linkedin.com/in/kevin-parekh-a425013b2/) | [TICL Academy](https://academy.ticl.in)
